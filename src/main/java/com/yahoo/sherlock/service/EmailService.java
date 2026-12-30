@@ -122,7 +122,7 @@ public class EmailService {
     }
 
     /**
-     * Create the emaile handle.
+     * Create the email handle.
      * @param owner owner name
      * @param ownerEmailIdList owner email ids list
      * @return email handle
@@ -236,7 +236,7 @@ public class EmailService {
                     if (!(isNoDataCase(anomalyReports) || isErrorCase(anomalyReports))) {
                         // render the email HTML
                         String messageHtml = thymeleafTemplateEngine.render(new ModelAndView(params, "table"));
-                        log.info("Thymeleaf rendered sunccessfully.");
+                        log.info("Thymeleaf rendered successfully.");
                         emailHandle.setSubject("Sherlock: Anomaly report");
                         emailHandle.setTextHTML(messageHtml);
                         emailHandle.addHeader("X-Priority", 5);

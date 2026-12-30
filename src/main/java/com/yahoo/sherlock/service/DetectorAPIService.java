@@ -49,7 +49,7 @@ public abstract class DetectorAPIService {
     protected Properties p = null;
 
     /**
-     * An abstract method implemented separated in each DetectorAPIService class.
+     * An abstract method implemented separately in each DetectorAPIService class.
      * It runs an anomaly detection job, returning a list of DetectorResult that
      * contains a list of anomalies, the original time series data, and the
      * forecasted data sequence.
@@ -61,8 +61,8 @@ public abstract class DetectorAPIService {
     public abstract List<DetectorResult> detectAnomaliesAndForecast(List<TimeSeries> timeSeriesList) throws SherlockException;
 
     /**
-     * An abstract method implemented separated in each DetectorAPIService class.
-     * It runs an anomaly detection job, returning a list of Amomalies.
+     * An abstract method implemented separately in each DetectorAPIService class.
+     * It runs an anomaly detection job, returning a list of Anomalies.
      *
      * @param timeseries the time series to analyze
      * @param endTimeMinutes the end time of the detection task
@@ -179,7 +179,7 @@ public abstract class DetectorAPIService {
     }
 
     /**
-     * Generate an empty Anomly instance marked with NODATA based on a given time series.
+     * Generate an empty Anomaly instance marked with NODATA based on a given time series.
      *
      * @param timeSeries time series for which to generate empty anomaly
      * @return an anomaly that represents no data

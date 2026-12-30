@@ -94,7 +94,7 @@ public class JsonTimeSeries {
     }
 
     /**
-     * Constructor to deserialize JSON array to JSON data sequence and intialize query metadata.
+     * Constructor to deserialize JSON array to JSON data sequence and initialize query metadata.
      *
      * @param jsonArray Druid response
      * @param query     associated query
@@ -122,7 +122,7 @@ public class JsonTimeSeries {
     /**
      * Method to initialize and return new timeseries.
      *
-     * @param uuid            uuid to be used as an unique id for new timeseries
+     * @param uuid            uuid to be used as a unique id for new timeseries
      * @param metricName      metric name associated with the new timeseries
      * @param dimensionValues group by dimensions involved in new timeseries data
      * @return a new time series with the given parameters
@@ -225,7 +225,7 @@ public class JsonTimeSeries {
     private void processJsonBlob(Long parsedTimeStamp, JsonElement blob) throws SherlockException {
         // Get the groupby dimension values comma(,) separated
         String dimensionValues = (dimensions.size() == 0) ? "" : getGroupByDimensionValues(blob);
-        // Check for 'null' as a dimesional value
+        // Check for 'null' as a dimensional value
         if (!dimensionValues.contains("null")) {
             for (String metricName : metrics) {
                 if (metricName == null) {
@@ -250,7 +250,7 @@ public class JsonTimeSeries {
 
     /**
      * Method to parse 'result' JSON object (it can be a JSON array or JSON object with JSON primitives).
-     * This case occures when there is one groupby dimension or none.
+     * This case occurs when there is one groupby dimension or none.
      *
      * @param parsedTimeStamp parsed timestamp in seconds format
      * @param jsonDataPoint   JSON datapoint containing timestamp and result
@@ -280,7 +280,7 @@ public class JsonTimeSeries {
 
     /**
      * Method to parse 'event' JSON object (it is always a JSON object with JSON primitives).
-     * This case occures when there is more than one groupby dimensions.
+     * This case occurs when there is more than one groupby dimension.
      *
      * @param parsedTimeStamp parsed timestamp in seconds format
      * @param jsonDataPoint   JSON datapoint containing timestamp and event

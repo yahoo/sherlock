@@ -145,9 +145,9 @@ public class Routes {
     }
 
     /**
-     * Inititialize the routes default settings.
+     * Initialize the routes default settings.
      *
-     * @throws SherlockException exception in intialization
+     * @throws SherlockException exception in initialization
      */
     public static void init() throws SherlockException {
         initParams();
@@ -710,7 +710,7 @@ public class Routes {
         try {
             // get jobinfo from database
             jobMetadata = jobAccessor.getJobMetadata(request.params(Constants.ID));
-            // stop the job in the sheduler
+            // stop the job in the scheduler
             schedulerService.stopJob(jobMetadata.getJobId());
             // change the job status to stopped
             jobMetadata.setJobStatus(JobStatus.STOPPED.getValue());
@@ -745,7 +745,7 @@ public class Routes {
             try {
                 // get jobinfo from database
                 jobMetadata = jobAccessor.getJobMetadata(id);
-                // stop the job in the sheduler
+                // stop the job in the scheduler
                 schedulerService.stopJob(jobMetadata.getJobId());
                 // change the job status to stopped
                 jobMetadata.setJobStatus(JobStatus.STOPPED.getValue());
@@ -941,7 +941,7 @@ public class Routes {
             response.status(200);
             return cluster.getClusterId().toString();
         } catch (SherlockException | IOException e) {
-            log.error("Error occured while adding Druid Cluster!", e);
+            log.error("Error occurred while adding Druid Cluster!", e);
             response.status(500);
             return e.getMessage();
         }
@@ -961,7 +961,7 @@ public class Routes {
             params.put("clusters", clusterAccessor.getDruidClusterList());
             params.put(Constants.TITLE, "Druid Clusters");
         } catch (Exception e) {
-            log.error("Fatal error occured while retrieving Druid clusters!", e);
+            log.error("Fatal error occurred while retrieving Druid clusters!", e);
             params.put(Constants.ERROR, e.getMessage());
         }
         return new ModelAndView(params, "druidList");

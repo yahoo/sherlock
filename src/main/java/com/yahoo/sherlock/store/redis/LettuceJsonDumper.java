@@ -369,7 +369,7 @@ public class LettuceJsonDumper
     }
 
     /**
-     * Method to write inices to redis.
+     * Method to write indices to redis.
      * @param indices map : key - index key, value - string array of index values
      */
     public void writeIndexesToRedis(Map<String, String[]> indices) {

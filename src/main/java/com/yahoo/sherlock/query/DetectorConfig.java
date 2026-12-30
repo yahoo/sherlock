@@ -835,7 +835,7 @@ public class DetectorConfig {
 
     /**
      * Alternative to "MAX_ANOMALY_TIME_AGO" parameter.
-     * The Anomaly Detection Window starting time in senconds.
+     * The Anomaly Detection Window starting time in seconds.
      * Start time is excluded from anomaly detection window,
      * If set to "0" then "MAX_ANOMALY_TIME_AGO" comes
      * into effect.

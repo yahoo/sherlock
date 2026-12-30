@@ -117,7 +117,7 @@ public class NumberUtils {
 
     /**
      * @param str string to check
-     * @return whether the string is a booelan type
+     * @return whether the string is a boolean type
      */
     public static boolean isBoolean(String str) {
         if (str == null) {

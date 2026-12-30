@@ -68,7 +68,7 @@ public class QueryBuilder {
      */
     private Integer queryStartPos;
     /**
-     * The end poistion of the right curly
+     * The end position of the right curly
      * of the important query.
      */
     private Integer queryEndPos;
@@ -344,7 +344,7 @@ public class QueryBuilder {
     }
 
     /**
-     * Ensure that the query json object has the necessary propeties.
+     * Ensure that the query json object has the necessary properties.
      *
      * @param object query json object to validate
      * @throws SherlockException if some parameters are missing

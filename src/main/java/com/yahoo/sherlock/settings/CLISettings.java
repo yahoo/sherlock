@@ -136,7 +136,7 @@ public class CLISettings {
     /**
      * Job email address for failures.
      */
-    @Parameter(names = "--failure-email", description = "email to recieve pipeline failures.", validateWith = EmailValidator.class)
+    @Parameter(names = "--failure-email", description = "email to receive pipeline failures.", validateWith = EmailValidator.class)
     public static String FAILURE_EMAIL;
 
     /**
