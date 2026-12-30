@@ -34,7 +34,7 @@ Sherlock is an anomaly detection service built on top of [Druid](http://druid.io
 
 ### Timeseries Generation
     
-Timeseries generation is the first phase of Sherlock's anomaly detection. The user inputs a full Druid JSON query with a metric name and group-by dimensions. Sherlock validates the query, adjusts the time interaval and granularity based on the EGADS config, and makes a call to Druid. Druid responds with an array of time-series, which are parsed into EGADS time-series.
+Timeseries generation is the first phase of Sherlock's anomaly detection. The user inputs a full Druid JSON query with a metric name and group-by dimensions. Sherlock validates the query, adjusts the time interval and granularity based on the EGADS config, and makes a call to Druid. Druid responds with an array of time-series, which are parsed into EGADS time-series.
     
 #### Sample Druid Query:
 ```json
@@ -281,7 +281,7 @@ This defines minimum fraction of datapoints needed in the timeseries to consider
 #### http-client-timeout
 HttpClient timeout can be configured using this(in millis). (default value 20000)
 #### backup-redis-db-path
-Backup redis DB at given file path as json dump of indices and objects. Backup is done per day at midnight. Default this parameter is null i.e. no buckup. However, BGSAVE command is run at midnight to save redis local dump.
+Backup redis DB at given file path as json dump of indices and objects. Backup is done per day at midnight. By default this parameter is null i.e. no backup. However, BGSAVE command is run at midnight to save redis local dump.
 #### druid-brokers-list-file
 Specify the path to an access control list file of permitted druid broker hosts for querying. Format: `<host1>:<port>,<host2>:<port>...` (default null i.e any host is allowed)
 #### truststore-path

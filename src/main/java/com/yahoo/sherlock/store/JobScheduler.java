@@ -52,7 +52,7 @@ public interface JobScheduler {
 
     /**
      * Remove a job from the priority queue, so that it will
-     * not longer be executed. This method shoul be an atomic operation.
+     * no longer be executed. This method should be an atomic operation.
      *
      * @param jobId the job ID to remove
      * @throws IOException          if an error occurs while unscheduling the job
@@ -91,7 +91,7 @@ public interface JobScheduler {
      * Get an ordered list of all job IDs in the queue sorted
      * from highest timestamp to lowest timestamp.
      *
-     * @return an list of schedule job IDs
+     * @return a list of schedule job IDs
      * @throws IOException if an error occurs while retrieving the list
      */
     List<JobMetadata> getAllQueue() throws IOException;

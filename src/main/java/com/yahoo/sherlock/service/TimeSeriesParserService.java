@@ -121,7 +121,7 @@ public class TimeSeriesParserService {
      * This method takes a list of time series for an entire time frame and
      * returns {@code fillIntervals} number of sub series lists that contain
      * a subset of the points in each of the source time series. This method
-     * is used to parition Druid query results into time series for each
+     * is used to partition Druid query results into time series for each
      * backfill period.
      *
      * @param sources          the source time series

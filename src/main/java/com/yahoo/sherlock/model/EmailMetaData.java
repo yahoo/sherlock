@@ -57,7 +57,7 @@ public class EmailMetaData implements Serializable {
     }
 
     /**
-     * Constructor to intialize default object.
+     * Constructor to initialize default object.
      * @param emailId emailId to add
      */
     public EmailMetaData(String emailId) {

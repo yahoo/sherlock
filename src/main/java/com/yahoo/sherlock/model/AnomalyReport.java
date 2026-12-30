@@ -186,7 +186,7 @@ public class AnomalyReport implements Serializable {
 
     /**
      * Decodes the hours since epoch timestamps stored in
-     * the anomaly parameteres into readable timestamps joined
+     * the anomaly parameters into readable timestamps joined
      * with newlines to be displayed on the front end.
      * @return readable timestamps separated by new lines
      */

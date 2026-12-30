@@ -55,7 +55,7 @@ public class SSslConfigs {
     @SSLProperty(name = Constants.KEYSTORE_TYPE)
     private String keyStoreType;
 
-    /** Key store paaaword. **/
+    /** Key store password. **/
     @SSLProperty(name = Constants.KEYSTORE_PASS)
     private transient String keyStorePass;
 
@@ -67,7 +67,7 @@ public class SSslConfigs {
     @SSLProperty(name = Constants.CERT_PATH)
     private String certPath;
 
-    /** Strict hostname varification boolean param. **/
+    /** Strict hostname verification boolean param. **/
     @SSLProperty(name = Constants.HOSTNAME_STRICT_VERIFICATION)
     private Boolean strict = true;
 

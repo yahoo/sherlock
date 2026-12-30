@@ -69,7 +69,7 @@ public class DetectorService {
      * @param cluster           the Druid cluster to issue the query
      * @param jobMetadata       job metadata
      * @return list of anomalies
-     * @throws SherlockException exeption thrown while runnig the anomaly detector components
+     * @throws SherlockException exception thrown while running the anomaly detector components
      * @throws DruidException    if an error querying druid occurs
      */
     public List<Anomaly> detect(

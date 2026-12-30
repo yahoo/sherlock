@@ -122,7 +122,7 @@ public class HttpService {
      *
      * @param cluster the cluster to query
      * @return the status code from querying the cluster
-     * @throws DruidException if an error occured while contacting the cluster
+     * @throws DruidException if an error occurred while contacting the cluster
      */
     public int queryDruidClusterStatus(DruidCluster cluster) throws DruidException {
         log.info("Calling Druid broker for status.");

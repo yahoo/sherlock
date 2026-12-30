@@ -159,7 +159,7 @@ public class DetectorResult {
      * The series are the original data, the predicted data,
      * and the anomalies.
      * <p>
-     * This method will traverse all the series simulataneously
+     * This method will traverse all the series simultaneously
      * in order to ensure that each as a data point, which may be
      * of null value, for every time. This is because nvd3 poorly
      * handles missing data points, as opposed to null points.

@@ -252,7 +252,7 @@ public class LettuceEmailMetadataAccessor extends AbstractLettuceAccessor implem
             };
             cmd.flushCommands();
             await(emailIndexFutureList);
-            log.info("Succesfully deleted email {}", emailId);
+            log.info("Successfully deleted email {}", emailId);
         } catch (Exception e) {
             log.error("Error occurred while deleting emails metadata!", e);
             throw new IOException(e.getMessage(), e);

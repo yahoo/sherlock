@@ -209,7 +209,7 @@ public class JobExecutionService {
      * @param granularity      the data granularity
      * @param intervals        intervals to lookback
      * @throws SherlockException    if an error occurs during processing
-     * @throws DruidException       if an error occurs during quering druid
+     * @throws DruidException       if an error occurs during querying druid
      * @throws InterruptedException if an error occurs in the thread
      * @throws IOException          if an error occurs while accessing the backend
      */
